@@ -17,7 +17,19 @@ def total_distance(program: str) -> int:
 
     return total_steps
 
+
+def rearrange(program: str) -> str:
+    arranged_order = "rvbgyo"
+    arranged_string = ""
+
+    for color in arranged_order:
+        count_in_program = program.count(color)
+        arranged_string += color * count_in_program
+
+    return arranged_string
+
+
 with open("day02/input.txt") as file:
     content = file.read().strip()
 
-print(total_distance(content))
+print(total_distance(rearrange(content)))
