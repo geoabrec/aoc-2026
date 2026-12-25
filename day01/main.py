@@ -3,7 +3,7 @@ with open("input.txt") as f:
 
 counts = {}
 
-for line in line:
+for line in lines:
     id_num = int(line)
     if id_num in counts:
         counts[id_num] += 1
