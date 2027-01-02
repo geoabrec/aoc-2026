@@ -37,7 +37,7 @@ def count_rotated_squares(grid: list[str]) -> int:
 
 
 if __name__ == "__main__":
-    with open("input.txt") as file:
+    with open("day03/input.txt") as file:
         grid = file.read().split()
     print(count_squares(grid))
     print("---")

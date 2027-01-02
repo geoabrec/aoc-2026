@@ -29,7 +29,7 @@ def rearrange(program: str) -> str:
     return arranged_string
 
 
-with open("input.txt") as file:
+with open("day02/input.txt") as file:
     content = file.read().strip()
 
 print(total_distance(rearrange(content)))

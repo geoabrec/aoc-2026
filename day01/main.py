@@ -1,4 +1,4 @@
-with open("input.txt") as f:
+with open("day01/input.txt") as f:
     lines = f.read().split()
 
 counts = {}
