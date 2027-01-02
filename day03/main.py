@@ -1,3 +1,6 @@
+import pathlib
+
+
 def count_squares(grid: list[str]) -> int:
     count = 0
     rows = len(grid)
@@ -37,7 +40,7 @@ def count_rotated_squares(grid: list[str]) -> int:
 
 
 if __name__ == "__main__":
-    with open("day03/input.txt") as file:
+    with open(pathlib.Path(__file__).with_name("input.txt")) as file:
         grid = file.read().split()
     print(count_squares(grid))
     print("---")

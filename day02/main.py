@@ -1,3 +1,6 @@
+import pathlib
+
+
 def distance(current: int, target: int) -> int:
     total_steps = (target - current) % 6
     if target == current:
@@ -29,7 +32,7 @@ def rearrange(program: str) -> str:
     return arranged_string
 
 
-with open("day02/input.txt") as file:
+with open(pathlib.Path(__file__).with_name("input.txt")) as file:
     content = file.read().strip()
 
 print(total_distance(rearrange(content)))

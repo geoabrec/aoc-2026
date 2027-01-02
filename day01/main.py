@@ -1,4 +1,6 @@
-with open("day01/input.txt") as f:
+import pathlib
+
+with open(pathlib.Path(__file__).with_name("input.txt")) as f:
     lines = f.read().split()
 
 counts = {}
